@@ -1,0 +1,16 @@
+name: Arithmetic discrepancy
+description: Report a wrong bounded difference, ratio, classification or exact mean.
+title: "[Model]: "
+body:
+  - type: textarea
+    id: expected
+    attributes:
+      label: Invented values, mode, threshold, and independent arithmetic
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual cell or aggregate result
+    validations:
+      required: true
