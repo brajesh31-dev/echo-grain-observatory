@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An original fictional two-channel tile arithmetic observatory, with exact difference, ratio and threshold classification.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://brajesh31-dev.github.io/echo-grain-observatory/">
+<link rel="stylesheet" href="./style.css?v=1bdc451067dd">
+<link rel="icon" href="./grain.svg?v=0febe769dca8" type="image/svg+xml">
+<title>Echo Grain Observatory | Synthetic tile arithmetic</title>
+</head>
+<body>
+<a class="skip" href="#bench-title">Skip to the arithmetic plate</a>
+<header class="mast"><span class="mark">E<span>G</span></span><span>Abstract channel study / instrument folio</span><span>Tile series 01</span></header>
+<main>
+<section class="hero">
+<div><p class="kicker">Two invented channels · sixty-four cells</p><h1>Echo<br>Grain<br><i>Observatory.</i></h1><p>Compare paired integer grains, change the arithmetic threshold and inspect every cell with an exact receipt. A small abstract study of what a difference and a ratio actually mean.</p></div>
+<img src="./grain.svg?v=0febe769dca8" alt="Original abstract instrument plate with two geometric tile strips and amber registration marks">
+</section>
+<p class="notice"><strong>Synthetic classroom arrays.</strong> These are invented unitless values from zero to nine, not radar imagery, reflectance measurements, Earth locations, signals, forecasts or scientific classification. No real SAR processing, observation or interpretation is implemented.</p>
+<p id="loading" role="status">Opening the local plate folio…</p>
+<section id="load-error" hidden><p>Plate catalogue unavailable or invalid.</p><button id="retry">Retry</button></section>
+<section id="lab" hidden>
+<section class="controls"><div><p class="kicker">01 / choose a plate and rule</p><h2 id="bench-title" tabindex="-1">Set the arithmetic.</h2></div>
+<div class="control-grid"><label>Synthetic tile<select id="tile"></select></label><label>Mode<select id="mode"><option value="difference">Difference B − A</option><option value="ratio">Ratio B / A</option></select></label><label>Threshold<select id="threshold"></select></label><button id="swap" aria-pressed="false">Swap A and B</button><button id="reset" class="subtle">Reset plate</button></div>
+<p id="tile-description" class="small"></p><p id="boundary" class="boundary"></p><p id="error" role="alert" hidden></p></section>
+<section class="source-plates"><div><p class="kicker">02 / input plate A</p><h2>Grain A</h2><p class="small" id="a-origin"></p><div id="raw-a" class="raw-grid" aria-label="Input A numeric matrix"></div></div><div><p class="kicker">03 / input plate B</p><h2>Grain B</h2><p class="small" id="b-origin"></p><div id="raw-b" class="raw-grid" aria-label="Input B numeric matrix"></div></div></section>
+<section class="workbench"><div class="plate"><p class="kicker">04 / derived arithmetic plate</p><h2>Every classified cell.</h2>
+<p id="keyboard" class="small">Select a cell or use arrows, Home/End and Ctrl+Home/End. Color is supplementary: +, −, · and × carry the class in text.</p>
+<div id="matrix" class="matrix" role="group" aria-label="Derived arithmetic cell selections" aria-describedby="keyboard"></div>
+<div class="legend"><span><i class="rise"></i> + Above</span><span><i class="fall"></i> − Below</span><span><i class="quiet"></i> · Between</span><span><i class="undefined"></i> × Unavailable</span></div>
+</div><aside class="receipt"><p class="kicker">05 / selected cell receipt</p><h2 id="cell-title"></h2><dl id="cell-detail"></dl>
+<p id="cell-live" role="status" aria-live="polite"></p></aside></section>
+<section class="aggregate"><p class="kicker">06 / plate receipt</p><h2>Count all sixty-four.</h2><div id="counts" class="counts"></div><p id="mean" class="mean"></p><p id="mean-exact" class="small"></p><p id="aggregate-live" role="status" aria-live="polite"></p></section>
+<section class="context"><p class="kicker">07 / boundaries of this exercise</p><h2>Arithmetic, not observation.</h2><p>Difference uses B−A. Ratio uses B/A, with zero A unavailable including 0/0, and compares distance from one with exact rational boundaries. Aggregates exclude unavailable values; no smoothing, calibration, spatial analysis or physical inference is performed. Conceptual inspiration is the official <a href="https://www.spaceappschallenge.org/2025/challenges/through-the-radar-looking-glass-revealing-earth-processes-with-sar/">NASA Space Apps 2025 Through the Radar Looking Glass</a> challenge. This original exercise is not an entrant, submission, scientific SAR tool or affiliated project.</p></section>
+</section>
+</main>
+<footer>Echo Grain Observatory · independent synthetic arithmetic · no data uploads, real signals, audio or storage</footer>
+<script type="module" src="./app.mjs?v=8fed8f590485"></script>
+</body>
+</html>
