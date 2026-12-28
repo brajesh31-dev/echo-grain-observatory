@@ -1,0 +1,17 @@
+name: Interface issue
+description: Report a reproducible synthetic plate, keyboard, layout or focus defect.
+title: "[Interface]: "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Invented tile, coordinate and steps
+      description: No real measurements, images, locations or personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result, browser and viewport
+    validations:
+      required: true
