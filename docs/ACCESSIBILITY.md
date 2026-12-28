@@ -1,0 +1,11 @@
+# Accessible arithmetic plate
+
+The skip link moves to the arithmetic controls. Tile, mode and threshold use visible labeled native selects; Swap and Reset are native buttons. Swap exposes its pressed state. Controls are normal keyboard tab stops with visible focus outlines. There is no free-form input or pointer-only canvas interaction.
+
+The derived plate has 64 native cell buttons in a programmatic group. A roving tabindex keeps only one cell in the normal tab order. Arrow keys move horizontally or vertically without wrapping. Home/End reach the current row edges and Ctrl+Home/End the first/last cell. Enter/Space or a pointer activates the selected button; focus is restored to the selected control after rerender. Each button has an accessible name containing row, column, A and B values, active result and class; aria-pressed identifies selection. The corresponding raw plate highlights are supplementary.
+
+The class is conveyed in both color and a visible symbol plus actual numeric value: + Above, − Below, · Between, × Unavailable. The selected receipt gives exact A, B, signed difference, reduced ratio or unavailable, active mode result, class and explanation in text. It remains understandable without the color and geometric arrangement. A live region reports selected cell results. The aggregate receipt provides numeric counts, exact mean fraction, valid count and plain-language unavailable state. It does not treat denominator zero as a valid zero value.
+
+The two input plates display all raw integers; on narrow widths they stack. The main derived grid stays within its container using eight bounded columns; the text detail provides a readable alternative to interpreting small cells. The 8×8 cell density uses smaller touch targets at narrow widths, with native keyboard selection retained. The prepared browser matrix verifies 1280/768/390/320 CSS pixels in both standard and reduced motion, actual focus and roving index endpoints, accurate class and value receipts, no document overflow, malformed local-data recovery and real fixture 404. Reduced motion suppresses transitions.
+
+No exhaustive screen-reader, zoom, forced-colors, contrast or accessibility conformance certification has been performed at candidate stage. Report specific interface failures with synthetic tile and coordinate only, without personal data.
